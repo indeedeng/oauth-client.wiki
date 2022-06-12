@@ -4,4 +4,4 @@
 2. [OAuthClients]()
     1. [ThreeLeggedOAuthClient](https://github.com/indeedeng/oauth-client/wiki/ThreeLeggedOAuthClient)
     2. [TwoLeggedOAuthClient](https://github.com/indeedeng/oauth-client/wiki/TwoLeggedOAuthClient)
-3. [IndeedAccessTokenValidator]()
+3. [IndeedAccessTokenValidator](https://github.com/indeedeng/oauth-client/wiki/IndeedAccessTokenValidator)
