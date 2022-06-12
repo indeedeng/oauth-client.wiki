@@ -1,5 +1,9 @@
 Welcome to the oauth-client wiki!
 
+This project is based on the Indeed authorization documentation:  
+https://developer.indeed.com/docs/authorization/3-legged-oauth  
+https://developer.indeed.com/docs/authorization/2-legged-oauth
+
 ***
 
 # Table of Contents
