@@ -6,6 +6,6 @@ Welcome to the oauth-client wiki!
 
 1. [Dependencies](https://github.com/indeedeng/oauth-client/wiki/Dependencies)
 2. [OAuthClients]()
-    1. [ThreeLeggedOAuthClient]()
-    2. [TwoLeggedOAuthClient]()
+    1. [ThreeLeggedOAuthClient](https://github.com/indeedeng/oauth-client/wiki/ThreeLeggedOAuthClient)
+    2. [TwoLeggedOAuthClient](https://github.com/indeedeng/oauth-client/wiki/TwoLeggedOAuthClient)
 3. [IndeedAccessTokenValidator]()
